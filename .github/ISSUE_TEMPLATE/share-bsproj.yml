@@ -1,0 +1,26 @@
+name: Share a .bsproj
+description: Contribute a legacy BannedStory project file for backwards-compatibility testing
+title: "[bsproj] "
+labels: ["bsproj-sample"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! Real project files are the best way for us to cover the old format.
+        Please only share projects you're comfortable making public — shared files may be added
+        to this repo's `projects/` folder as test fixtures.
+  - type: textarea
+    id: file
+    attributes:
+      label: Project file
+      description: Attach the .bsproj here (zip it first — GitHub doesn't accept bare .bsproj attachments) or paste a download link.
+      placeholder: Drag & drop a .zip of your .bsproj, or paste a link.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should it look like?
+      description: Anything you remember — which app it was made in (BS4/BS5), what the scene contains, whether it currently loads in the new editor.
+    validations:
+      required: false
